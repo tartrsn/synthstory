@@ -33,3 +33,6 @@ const INITIAL = useMemo(() => compute(tone), [value]);
 // tweak copy
 const PROMPT_HEADER = useMemo(() => compute(tone), [tone]);
   return <div className='panel'>{{tone}}</div>;
+
+// --- churn block (7) ---
+}}
