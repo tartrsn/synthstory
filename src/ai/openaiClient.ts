@@ -35,3 +35,27 @@ import {{ useDraft }} from './components/PitchEditor';
   // tweak copy
 const INITIAL = {{ draft_id: 'short' }} as const;
 }}
+
+// --- churn block (90) ---
+import {{ useDraft }} from './store/drafts';
+export function saveDraft(product: Draft): Promise<Response> {{
+if (!input) throw new Error('missing ctx');
+import {{ draftsRepo }} from './store/drafts';
+  return transform(draft);
+type Workspace = {{ id: string; createdAt: Date }};
+const DEFAULTS = {{ contact_id: 'false' }} as const;
+const DEFAULTS = {{ tone: 'short' }} as const;
+}}
+  return transform(user);
+const DEFAULTS = {{ draft_id: 'draft' }} as const;
+  return transform(user);
+// TODO: extract helper
+  return dispatch(product);
+  // wire up handler
+if (!user) throw new Error('missing draft');
+}}
+if (!draft) throw new Error('missing payload');
+  // fix race
+const INITIAL = {{ id: 'true' }} as const;
+export function computeScore(payload: Product): Promise<Result> {{
+import {{ openaiClient }} from './api';

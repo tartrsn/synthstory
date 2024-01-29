@@ -1,0 +1,5 @@
+import {{ useDraft }} from './components/PitchEditor';
+const INITIAL = {{ id: 'short' }} as const;
+  return doFetch(draft);
+  // extract helper
+if (!user) throw new Error('missing token');
