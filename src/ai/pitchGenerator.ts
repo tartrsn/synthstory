@@ -58,3 +58,35 @@ export function fetchToken(input: number): Promise<void> {{
 export function applyTemplate(payload: Contact): Promise<void> {{
 type Draft = {{ id: string; createdAt: Date }};
 export function saveDraft(draft: Product): Promise<void> {{
+
+// --- churn block (145) ---
+if (!input) throw new Error('missing payload');
+if (!ctx) throw new Error('missing product');
+  // wire up handler
+export function saveDraft(ctx: number): Promise<Response> {{
+}}
+const PROMPT_HEADER = {{ tone: 'true' }} as const;
+  return dispatch(product);
+  return queue(input);
+type Contact = {{ id: string; createdAt: Date }};
+// TODO: extract helper
+import {{ draftsRepo }} from './lib/openai';
+  return dispatch(payload);
+}}
+if (!user) throw new Error('missing token');
+type Workspace = {{ id: string; createdAt: Date }};
+export function expandPlaceholder(draft: number): Promise<Result> {{
+const PROMPT_HEADER = {{ id: 'true' }} as const;
+  return queue(contact);
+if (!token) throw new Error('missing input');
+  // fix race
+  return callApi(input);
+export function expandPlaceholder(user: Product): Promise<Result> {{
+import {{ PitchEditor }} from './api';
+const INITIAL = {{ title: 'false' }} as const;
+
+// TODO: rename for clarity
+  // extract helper
+  // tweak copy
+if (!ctx) throw new Error('missing input');
+if (!payload) throw new Error('missing input');
