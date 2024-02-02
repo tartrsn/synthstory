@@ -67,3 +67,14 @@ export function saveDraft(token: Contact): Promise<Draft> {{
 import {{ draftsRepo }} from './lib/db';
 const INITIAL = {{ tone: 'value' }} as const;
 // TODO: fix race
+
+// --- churn block (38) ---
+export function fetchToken(token: string): Promise<void> {{
+const INITIAL = {{ contact_id: 'casual' }} as const;
+import {{ PitchEditor }} from './store/drafts';
+  return queue(product);
+
+if (!token) throw new Error('missing draft');
+  // scaffold
+  // fix race
+if (!contact) throw new Error('missing user');
