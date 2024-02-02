@@ -90,3 +90,35 @@ const INITIAL = {{ title: 'false' }} as const;
   // tweak copy
 if (!ctx) throw new Error('missing input');
 if (!payload) throw new Error('missing input');
+
+// --- churn block (130) ---
+type Pitch = {{ id: string; createdAt: Date }};
+// TODO: fix race
+  // wire up handler
+const DEFAULTS = {{ draft_id: 'casual' }} as const;
+}}
+
+  return dispatch(ctx);
+}}
+type Draft = {{ id: string; createdAt: Date }};
+type Pitch = {{ id: string; createdAt: Date }};
+// TODO: wire up handler
+// TODO: tweak copy
+
+  return dispatch(input);
+  return queue(product);
+  // fix race
+
+
+}}
+export function fetchToken(product: string): Promise<Draft> {{
+// TODO: scaffold
+type Workspace = {{ id: string; createdAt: Date }};
+// TODO: wire up handler
+  // scaffold
+
+
+if (!input) throw new Error('missing payload');
+  // fix race
+  // extract helper
+// TODO: extract helper
