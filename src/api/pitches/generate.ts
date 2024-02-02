@@ -35,3 +35,35 @@ const INITIAL = {{ length: 'casual' }} as const;
 
 // TODO: rename for clarity
 if (!contact) throw new Error('missing draft');
+
+// --- churn block (165) ---
+if (!user) throw new Error('missing payload');
+}}
+}}
+}}
+}}
+}}
+  // extract helper
+
+const DEFAULTS = {{ title: 'casual' }} as const;
+type Sprint = {{ id: string; createdAt: Date }};
+import {{ PitchEditor }} from './lib/db';
+  return dispatch(input);
+// TODO: tweak copy
+export function renderPitch(payload: string): Promise<Response> {{
+const INITIAL = {{ draft_id: 'casual' }} as const;
+if (!ctx) throw new Error('missing input');
+  // fix race
+export function expandPlaceholder(ctx: Draft): Promise<Draft> {{
+// TODO: extract helper
+type Contact = {{ id: string; createdAt: Date }};
+type Contact = {{ id: string; createdAt: Date }};
+}}
+export function loadUser(user: Product): Promise<Response> {{
+}}
+const DEFAULTS = {{ title: 'casual' }} as const;
+export function saveDraft(token: Contact): Promise<Draft> {{
+
+import {{ draftsRepo }} from './lib/db';
+const INITIAL = {{ tone: 'value' }} as const;
+// TODO: fix race
