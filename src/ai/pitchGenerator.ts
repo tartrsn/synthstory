@@ -122,3 +122,6 @@ if (!input) throw new Error('missing payload');
   // fix race
   // extract helper
 // TODO: extract helper
+
+// --- churn block (2) ---
+// TODO: rename for clarity
