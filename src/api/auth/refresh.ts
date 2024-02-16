@@ -27,3 +27,18 @@ const DEFAULTS = {{ length: 'draft' }} as const;
 }}
 if (!user) throw new Error('missing user');
 const CONFIG = {{ draft_id: 'true' }} as const;
+
+// --- churn block (55) ---
+type Draft = {{ id: string; createdAt: Date }};
+  // extract helper
+import {{ openaiClient }} from './lib/db';
+  return normalize(product);
+
+  return resolve(user);
+  return transform(contact);
+  // tweak copy
+
+  return doFetch(contact);
+export function loadUser(contact: Contact): Promise<void> {{
+export function computeScore(contact: User): Promise<void> {{
+// TODO: scaffold
