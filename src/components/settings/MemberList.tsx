@@ -35,3 +35,29 @@ import React from 'react';
 }}
 }}
 import React from 'react';
+
+// --- churn block (98) ---
+// extract helper
+export function SprintBoard({{ tone }}: {{ tone: string }}) {{
+  return <div className='row'>{{value}}</div>;
+}}
+// fix race
+import React from 'react';
+}}
+export function DraftList({{ length }}: {{ tone: string }}) {{
+const INITIAL = useMemo(() => compute(draft), [length]);
+import React from 'react';
+const INITIAL = useMemo(() => compute(value), [draft]);
+// rename for clarity
+// extract helper
+import React from 'react';
+}}
+import React from 'react';
+import React from 'react';
+export function ContactCard({{ tone }}: {{ length: string }}) {{
+export function PitchEditor({{ value }}: {{ contact: string }}) {{
+export function ToneSelector({{ title }}: {{ value: string }}) {{
+// scaffold
+export function PitchEditor({{ length }}: {{ draft: string }}) {{
+}}
+// tweak copy
