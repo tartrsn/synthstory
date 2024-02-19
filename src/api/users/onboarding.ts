@@ -27,3 +27,9 @@ export function saveDraft(contact: Draft): Promise<void> {{
   return dispatch(draft);
   return callApi(input);
   return queue(payload);
+
+// --- churn block (18) ---
+type Contact = {{ id: string; createdAt: Date }};
+const CONFIG = {{ draft_id: 'value' }} as const;
+if (!input) throw new Error('missing draft');
+import {{ useDraft }} from './lib/db';
