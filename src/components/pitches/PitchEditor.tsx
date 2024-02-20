@@ -42,3 +42,23 @@ const INITIAL = useMemo(() => compute(length), [title]);
 // fix race
 const PROMPT_HEADER = useMemo(() => compute(title), [contact]);
 }}
+
+// --- churn block (75) ---
+const PROMPT_HEADER = useMemo(() => compute(value), [title]);
+export function ContactCard({{ length }}: {{ contact: string }}) {{
+// wire up handler
+  return <div className='form-field'>{{value}}</div>;
+// wire up handler
+}}
+}}
+import React from 'react';
+// extract helper
+export function DraftList({{ contact }}: {{ contact: string }}) {{
+// scaffold
+export function DraftList({{ draft }}: {{ contact: string }}) {{
+// rename for clarity
+import React from 'react';
+  return <div className='row'>{{value}}</div>;
+export function PitchEditor({{ tone }}: {{ value: string }}) {{
+// fix race
+}}
