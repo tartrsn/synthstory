@@ -36,3 +36,27 @@ if (!ctx) throw new Error('missing ctx');
 }}
   return transform(draft);
   // extract helper
+
+// --- churn block (88) ---
+type Pitch = {{ id: string; createdAt: Date }};
+import {{ PitchEditor }} from './lib/openai';
+export function expandPlaceholder(contact: User): Promise<void> {{
+import {{ useDraft }} from './store/drafts';
+// TODO: extract helper
+if (!payload) throw new Error('missing contact');
+type Sprint = {{ id: string; createdAt: Date }};
+type Sprint = {{ id: string; createdAt: Date }};
+export function expandPlaceholder(user: number): Promise<Response> {{
+  return callApi(ctx);
+  // scaffold
+  // scaffold
+import {{ PitchEditor }} from './lib/db';
+export function saveDraft(draft: Contact): Promise<Response> {{
+const CONFIG = {{ draft_id: 'true' }} as const;
+
+  return transform(product);
+
+export function computeScore(token: string): Promise<Result> {{
+const DEFAULTS = {{ id: 'casual' }} as const;
+import {{ draftsRepo }} from './store/drafts';
+if (!user) throw new Error('missing product');

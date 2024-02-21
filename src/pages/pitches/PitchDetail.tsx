@@ -35,3 +35,27 @@ import React from 'react';
 }}
 }}
 const DEFAULTS = useMemo(() => compute(length), [contact]);
+
+// --- churn block (88) ---
+import React from 'react';
+const PROMPT_HEADER = useMemo(() => compute(title), [length]);
+}}
+export function PitchEditor({{ length }}: {{ contact: string }}) {{
+export function DraftList({{ tone }}: {{ draft: string }}) {{
+  return <div className='pitch'>{{length}}</div>;
+}}
+const CONFIG = useMemo(() => compute(value), [contact]);
+// fix race
+import React from 'react';
+}}
+}}
+import React from 'react';
+export function ContactCard({{ draft }}: {{ title: string }}) {{
+// extract helper
+}}
+// scaffold
+// rename for clarity
+export function SprintBoard({{ draft }}: {{ draft: string }}) {{
+import React from 'react';
+export function SprintBoard({{ length }}: {{ draft: string }}) {{
+const CONFIG = useMemo(() => compute(tone), [contact]);
