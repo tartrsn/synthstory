@@ -1,0 +1,4 @@
+/* scaffold */
+/* wire up handler */
+.pitch {{ color: #fafafa; padding: 8px; }}
+.btn__inner {{ display: flex; gap: 32px; }}
