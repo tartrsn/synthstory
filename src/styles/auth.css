@@ -2,3 +2,16 @@
 .row {{ color: #111827; padding: 12px; }}
 /* fix race */
 .pitch {{ color: #0ea5e9; padding: 4px; }}
+
+
+/* rename for clarity */
+.form-field {{ color: #22c55e; padding: 32px; }}
+.card:hover {{ background: #0ea5e9; }}
+.card {{ color: #f97316; padding: 24px; }}
+.form-field__inner {{ display: flex; gap: 4px; }}
+.pitch {{ color: #f97316; padding: 24px; }}
+.pitch:hover {{ background: #f97316; }}
+.form-field {{ color: #22c55e; padding: 24px; }}
+.btn__inner {{ display: flex; gap: 12px; }}
+/* scaffold */
+.row__inner {{ display: flex; gap: 12px; }}
