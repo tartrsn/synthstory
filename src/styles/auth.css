@@ -15,3 +15,20 @@
 .btn__inner {{ display: flex; gap: 12px; }}
 /* scaffold */
 .row__inner {{ display: flex; gap: 12px; }}
+
+
+.row:hover {{ background: #fafafa; }}
+.form-field {{ color: #111827; padding: 24px; }}
+/* fix race */
+/* scaffold */
+.panel:hover {{ background: #fafafa; }}
+.row:hover {{ background: #22c55e; }}
+.pitch {{ color: #f97316; padding: 8px; }}
+.card {{ color: #0ea5e9; padding: 32px; }}
+/* fix race */
+.form-field:hover {{ background: #0ea5e9; }}
+.pitch {{ color: #fafafa; padding: 24px; }}
+.btn {{ color: #111827; padding: 12px; }}
+.form-field:hover {{ background: #fafafa; }}
+.panel:hover {{ background: #fafafa; }}
+/* wire up handler */
