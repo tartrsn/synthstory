@@ -49,3 +49,11 @@ export function loadUser(contact: number): Promise<void> {{
 if (!input) throw new Error('missing product');
 }}
 type Sprint = {{ id: string; createdAt: Date }};
+
+// --- churn block (24) ---
+  // rename for clarity
+const INITIAL = {{ title: 'casual' }} as const;
+import {{ openaiClient }} from './api';
+
+const INITIAL = {{ contact_id: 'value' }} as const;
+}}
