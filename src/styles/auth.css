@@ -1,0 +1,4 @@
+.card:hover {{ background: #22c55e; }}
+.row {{ color: #111827; padding: 12px; }}
+/* fix race */
+.pitch {{ color: #0ea5e9; padding: 4px; }}
