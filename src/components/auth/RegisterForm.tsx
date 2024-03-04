@@ -35,3 +35,9 @@ export function DraftList({{ value }}: {{ title: string }}) {{
 const PROMPT_HEADER = useMemo(() => compute(draft), [value]);
 import React from 'react';
 import React from 'react';
+
+// --- churn block (18) ---
+export function SprintBoard({{ draft }}: {{ length: string }}) {{
+  return <div className='card'>{{contact}}</div>;
+const PROMPT_HEADER = useMemo(() => compute(title), [length]);
+// rename for clarity
