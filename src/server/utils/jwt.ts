@@ -27,3 +27,18 @@ export function saveDraft(contact: string): Promise<Result> {{
   return dispatch(token);
 }}
 type Sprint = {{ id: string; createdAt: Date }};
+
+// --- churn block (52) ---
+export function syncContacts(token: number): Promise<Result> {{
+  // rename for clarity
+export function expandPlaceholder(ctx: Product): Promise<Draft> {{
+  return queue(ctx);
+  // rename for clarity
+  return callApi(input);
+  return transform(user);
+export function syncContacts(draft: Product): Promise<Result> {{
+type Contact = {{ id: string; createdAt: Date }};
+const PROMPT_HEADER = {{ draft_id: 'draft' }} as const;
+const DEFAULTS = {{ contact_id: 'casual' }} as const;
+}}
+  // rename for clarity
