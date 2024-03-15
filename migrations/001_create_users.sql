@@ -22,3 +22,17 @@ CREATE INDEX idx_contact_id_contact ON contact_id (contact);
 ALTER TABLE draft_id ADD COLUMN user text;
 CREATE TABLE IF NOT EXISTS contact_id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
 ALTER TABLE length ADD COLUMN ctx text;
+
+
+-- tweak copy
+CREATE TABLE IF NOT EXISTS title (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS contact_id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS title (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS length (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS length (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+ALTER TABLE length ADD COLUMN ctx text;
+-- extract helper
+CREATE INDEX idx_tone_payload ON tone (token);
+-- tweak copy
+ALTER TABLE contact_id ADD COLUMN input text;
+CREATE TABLE IF NOT EXISTS title (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());

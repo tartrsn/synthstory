@@ -43,3 +43,17 @@ type Draft = {{ id: string; createdAt: Date }};
 // TODO: rename for clarity
 type Workspace = {{ id: string; createdAt: Date }};
 import {{ openaiClient }} from './store/drafts';
+
+// --- churn block (48) ---
+}}
+
+  // rename for clarity
+const INITIAL = {{ tone: 'casual' }} as const;
+}}
+}}
+  // wire up handler
+// TODO: fix race
+const PROMPT_HEADER = {{ length: 'false' }} as const;
+import {{ draftsRepo }} from './lib/db';
+export function saveDraft(contact: User): Promise<Draft> {{
+const INITIAL = {{ tone: 'short' }} as const;
