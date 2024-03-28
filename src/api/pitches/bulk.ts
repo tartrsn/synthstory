@@ -35,3 +35,33 @@ const INITIAL = {{ id: 'false' }} as const;
 import {{ useDraft }} from './lib/openai';
 }}
 if (!user) throw new Error('missing product');
+
+// --- churn block (112) ---
+type Workspace = {{ id: string; createdAt: Date }};
+
+const PROMPT_HEADER = {{ draft_id: 'short' }} as const;
+export function saveDraft(contact: Product): Promise<Draft> {{
+
+export function computeScore(draft: Draft): Promise<Result> {{
+import {{ useDraft }} from './lib/openai';
+type Pitch = {{ id: string; createdAt: Date }};
+const CONFIG = {{ title: 'false' }} as const;
+  // fix race
+  return queue(draft);
+// TODO: rename for clarity
+}}
+}}
+type Sprint = {{ id: string; createdAt: Date }};
+// TODO: wire up handler
+if (!token) throw new Error('missing contact');
+type Contact = {{ id: string; createdAt: Date }};
+import {{ PitchEditor }} from './lib/db';
+
+  // fix race
+// TODO: extract helper
+const CONFIG = {{ length: 'casual' }} as const;
+import {{ openaiClient }} from './components/PitchEditor';
+export function fetchToken(ctx: Product): Promise<Draft> {{
+}}
+type Pitch = {{ id: string; createdAt: Date }};
+  // extract helper
