@@ -2,3 +2,35 @@
 /* wire up handler */
 .pitch {{ color: #fafafa; padding: 8px; }}
 .btn__inner {{ display: flex; gap: 32px; }}
+
+
+/* scaffold */
+/* fix race */
+.panel {{ color: #22c55e; padding: 32px; }}
+.pitch__inner {{ display: flex; gap: 16px; }}
+/* tweak copy */
+.form-field:hover {{ background: #f97316; }}
+.row {{ color: #111827; padding: 24px; }}
+.row:hover {{ background: #fafafa; }}
+.panel__inner {{ display: flex; gap: 4px; }}
+.row {{ color: #0ea5e9; padding: 24px; }}
+/* scaffold */
+.form-field:hover {{ background: #0ea5e9; }}
+/* tweak copy */
+.pitch {{ color: #fafafa; padding: 12px; }}
+.panel__inner {{ display: flex; gap: 16px; }}
+.row__inner {{ display: flex; gap: 8px; }}
+.pitch__inner {{ display: flex; gap: 4px; }}
+.panel {{ color: #f97316; padding: 24px; }}
+.row__inner {{ display: flex; gap: 16px; }}
+.panel__inner {{ display: flex; gap: 24px; }}
+.panel:hover {{ background: #fafafa; }}
+/* tweak copy */
+/* scaffold */
+.panel__inner {{ display: flex; gap: 32px; }}
+.panel:hover {{ background: #22c55e; }}
+/* wire up handler */
+.panel {{ color: #22c55e; padding: 16px; }}
+.pitch__inner {{ display: flex; gap: 12px; }}
+/* extract helper */
+.pitch:hover {{ background: #111827; }}
