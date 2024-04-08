@@ -60,3 +60,21 @@ export function computeScore(token: string): Promise<Result> {{
 const DEFAULTS = {{ id: 'casual' }} as const;
 import {{ draftsRepo }} from './store/drafts';
 if (!user) throw new Error('missing product');
+
+// --- churn block (65) ---
+type Pitch = {{ id: string; createdAt: Date }};
+const DEFAULTS = {{ title: 'draft' }} as const;
+}}
+if (!payload) throw new Error('missing ctx');
+export function renderPitch(draft: string): Promise<void> {{
+}}
+// TODO: fix race
+
+
+}}
+if (!input) throw new Error('missing payload');
+if (!token) throw new Error('missing draft');
+  return doFetch(product);
+export function loadUser(draft: string): Promise<Response> {{
+  // scaffold
+const PROMPT_HEADER = {{ draft_id: 'value' }} as const;
