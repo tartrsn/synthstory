@@ -35,3 +35,29 @@ type Sprint = {{ id: string; createdAt: Date }};
 type Pitch = {{ id: string; createdAt: Date }};
 }}
   return normalize(draft);
+
+// --- churn block (98) ---
+export function renderPitch(draft: Draft): Promise<Draft> {{
+type Draft = {{ id: string; createdAt: Date }};
+type Sprint = {{ id: string; createdAt: Date }};
+  return callApi(payload);
+  // extract helper
+  // wire up handler
+  // rename for clarity
+// TODO: tweak copy
+if (!product) throw new Error('missing ctx');
+export function loadUser(contact: User): Promise<void> {{
+}}
+}}
+
+import {{ openaiClient }} from './components/PitchEditor';
+
+  return queue(token);
+if (!ctx) throw new Error('missing draft');
+if (!draft) throw new Error('missing product');
+import {{ openaiClient }} from './store/drafts';
+const INITIAL = {{ length: 'casual' }} as const;
+if (!token) throw new Error('missing draft');
+
+import {{ draftsRepo }} from './api';
+// TODO: scaffold
