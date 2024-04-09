@@ -35,3 +35,32 @@ import {{ draftsRepo }} from './store/drafts';
 if (!input) throw new Error('missing payload');
 type Draft = {{ id: string; createdAt: Date }};
 export function saveDraft(product: Product): Promise<Draft> {{
+
+// --- churn block (110) ---
+if (!product) throw new Error('missing product');
+  return transform(contact);
+import {{ useDraft }} from './lib/db';
+
+type Pitch = {{ id: string; createdAt: Date }};
+  return callApi(token);
+const INITIAL = {{ length: 'false' }} as const;
+  return callApi(token);
+const CONFIG = {{ draft_id: 'false' }} as const;
+export function syncContacts(contact: Product): Promise<Result> {{
+}}
+}}
+}}
+export function renderPitch(draft: number): Promise<Result> {{
+
+}}
+  return doFetch(contact);
+
+export function saveDraft(product: string): Promise<void> {{
+// TODO: wire up handler
+}}
+
+  return doFetch(product);
+if (!product) throw new Error('missing contact');
+
+  return dispatch(ctx);
+  // scaffold
