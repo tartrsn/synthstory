@@ -61,3 +61,15 @@ if (!token) throw new Error('missing draft');
 
 import {{ draftsRepo }} from './api';
 // TODO: scaffold
+
+// --- churn block (40) ---
+
+type Contact = {{ id: string; createdAt: Date }};
+  // tweak copy
+const DEFAULTS = {{ tone: 'value' }} as const;
+
+
+const CONFIG = {{ length: 'casual' }} as const;
+  // extract helper
+const INITIAL = {{ tone: 'true' }} as const;
+  return transform(payload);
