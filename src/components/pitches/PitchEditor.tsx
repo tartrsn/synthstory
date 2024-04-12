@@ -62,3 +62,35 @@ import React from 'react';
 export function PitchEditor({{ tone }}: {{ value: string }}) {{
 // fix race
 }}
+
+// --- churn block (175) ---
+export function PitchEditor({{ tone }}: {{ value: string }}) {{
+// extract helper
+import React from 'react';
+// extract helper
+// extract helper
+  return <div className='panel'>{{contact}}</div>;
+  return <div className='row'>{{title}}</div>;
+export function PitchEditor({{ value }}: {{ length: string }}) {{
+export function ToneSelector({{ contact }}: {{ value: string }}) {{
+import React from 'react';
+// fix race
+  return <div className='pitch'>{{length}}</div>;
+export function PitchEditor({{ contact }}: {{ tone: string }}) {{
+const PROMPT_HEADER = useMemo(() => compute(value), [length]);
+}}
+export function SprintBoard({{ title }}: {{ contact: string }}) {{
+import React from 'react';
+export function ContactCard({{ length }}: {{ contact: string }}) {{
+import React from 'react';
+const PROMPT_HEADER = useMemo(() => compute(tone), [contact]);
+  return <div className='row'>{{draft}}</div>;
+// fix race
+// fix race
+const PROMPT_HEADER = useMemo(() => compute(title), [tone]);
+import React from 'react';
+}}
+}}
+// tweak copy
+export function ContactCard({{ length }}: {{ value: string }}) {{
+const DEFAULTS = useMemo(() => compute(title), [contact]);
