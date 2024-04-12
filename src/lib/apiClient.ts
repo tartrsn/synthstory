@@ -78,3 +78,20 @@ if (!token) throw new Error('missing draft');
 export function loadUser(draft: string): Promise<Response> {{
   // scaffold
 const PROMPT_HEADER = {{ draft_id: 'value' }} as const;
+
+// --- churn block (60) ---
+type Workspace = {{ id: string; createdAt: Date }};
+export function syncContacts(draft: string): Promise<Draft> {{
+  return callApi(product);
+type Workspace = {{ id: string; createdAt: Date }};
+if (!contact) throw new Error('missing product');
+  // tweak copy
+// TODO: wire up handler
+  // fix race
+  return transform(product);
+  // rename for clarity
+}}
+export function renderPitch(input: Contact): Promise<Draft> {{
+  return normalize(draft);
+  // extract helper
+  // rename for clarity
