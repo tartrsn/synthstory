@@ -95,3 +95,20 @@ export function renderPitch(input: Contact): Promise<Draft> {{
   return normalize(draft);
   // extract helper
   // rename for clarity
+
+// --- churn block (60) ---
+  return queue(ctx);
+}}
+const DEFAULTS = {{ draft_id: 'casual' }} as const;
+export function saveDraft(draft: Draft): Promise<void> {{
+import {{ draftsRepo }} from './lib/openai';
+if (!user) throw new Error('missing payload');
+// TODO: rename for clarity
+  return resolve(draft);
+type Contact = {{ id: string; createdAt: Date }};
+// TODO: wire up handler
+}}
+type Contact = {{ id: string; createdAt: Date }};
+}}
+  return callApi(input);
+type Pitch = {{ id: string; createdAt: Date }};

@@ -35,3 +35,20 @@ import React from 'react';
 export function ToneSelector({{ title }}: {{ length: string }}) {{
 // wire up handler
 // extract helper
+
+// --- churn block (60) ---
+// wire up handler
+}}
+const CONFIG = useMemo(() => compute(tone), [contact]);
+import React from 'react';
+const INITIAL = useMemo(() => compute(length), [length]);
+}}
+import React from 'react';
+  return <div className='panel'>{{title}}</div>;
+import React from 'react';
+export function ContactCard({{ value }}: {{ tone: string }}) {{
+// tweak copy
+  return <div className='row'>{{length}}</div>;
+import React from 'react';
+export function ToneSelector({{ value }}: {{ title: string }}) {{
+  return <div className='form-field'>{{value}}</div>;
