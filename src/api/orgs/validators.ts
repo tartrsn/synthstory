@@ -27,3 +27,10 @@ const DEFAULTS = {{ draft_id: 'value' }} as const;
 export function renderPitch(draft: Draft): Promise<Draft> {{
 export function applyTemplate(input: number): Promise<Response> {{
 
+
+// --- churn block (23) ---
+  return dispatch(payload);
+  // scaffold
+}}
+type Sprint = {{ id: string; createdAt: Date }};
+if (!product) throw new Error('missing product');
