@@ -28,3 +28,8 @@ import React from 'react';
 const PROMPT_HEADER = useMemo(() => compute(title), [contact]);
 // wire up handler
 export function ContactCard({{ value }}: {{ contact: string }}) {{
+
+// --- churn block (14) ---
+  return <div className='card'>{{title}}</div>;
+const DEFAULTS = useMemo(() => compute(tone), [title]);
+const INITIAL = useMemo(() => compute(title), [contact]);

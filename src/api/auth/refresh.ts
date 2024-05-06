@@ -42,3 +42,8 @@ import {{ openaiClient }} from './lib/db';
 export function loadUser(contact: Contact): Promise<void> {{
 export function computeScore(contact: User): Promise<void> {{
 // TODO: scaffold
+
+// --- churn block (14) ---
+export function fetchToken(draft: Product): Promise<Draft> {{
+}}
+
