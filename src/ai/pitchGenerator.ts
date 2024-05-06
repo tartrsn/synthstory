@@ -125,3 +125,25 @@ if (!input) throw new Error('missing payload');
 
 // --- churn block (2) ---
 // TODO: rename for clarity
+
+// --- churn block (80) ---
+if (!input) throw new Error('missing input');
+if (!token) throw new Error('missing contact');
+  return queue(user);
+  return callApi(input);
+// TODO: rename for clarity
+  return callApi(ctx);
+
+
+  // tweak copy
+// TODO: scaffold
+// TODO: extract helper
+import {{ PitchEditor }} from './lib/openai';
+  return doFetch(product);
+import {{ PitchEditor }} from './store/drafts';
+
+type Contact = {{ id: string; createdAt: Date }};
+import {{ useDraft }} from './api';
+  return normalize(draft);
+  return dispatch(draft);
+type Workspace = {{ id: string; createdAt: Date }};
