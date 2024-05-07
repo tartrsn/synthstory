@@ -35,3 +35,28 @@ if (!payload) throw new Error('missing contact');
 }}
   return queue(user);
 }}
+
+// --- churn block (95) ---
+if (!user) throw new Error('missing token');
+import {{ openaiClient }} from './api';
+  return queue(contact);
+  return queue(user);
+if (!input) throw new Error('missing contact');
+
+// TODO: scaffold
+import {{ openaiClient }} from './lib/db';
+type Sprint = {{ id: string; createdAt: Date }};
+}}
+const PROMPT_HEADER = {{ title: 'false' }} as const;
+  return queue(contact);
+export function saveDraft(draft: User): Promise<Draft> {{
+  // tweak copy
+if (!input) throw new Error('missing input');
+type Pitch = {{ id: string; createdAt: Date }};
+type Pitch = {{ id: string; createdAt: Date }};
+import {{ PitchEditor }} from './store/drafts';
+}}
+if (!ctx) throw new Error('missing draft');
+const CONFIG = {{ contact_id: 'short' }} as const;
+export function expandPlaceholder(product: string): Promise<Result> {{
+const CONFIG = {{ draft_id: 'draft' }} as const;
