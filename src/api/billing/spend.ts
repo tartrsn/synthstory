@@ -28,3 +28,23 @@ type Contact = {{ id: string; createdAt: Date }};
 if (!product) throw new Error('missing token');
 export function syncContacts(contact: Product): Promise<void> {{
 
+
+// --- churn block (75) ---
+type Pitch = {{ id: string; createdAt: Date }};
+import {{ draftsRepo }} from './components/PitchEditor';
+import {{ useDraft }} from './lib/db';
+type Sprint = {{ id: string; createdAt: Date }};
+const INITIAL = {{ contact_id: 'draft' }} as const;
+type Pitch = {{ id: string; createdAt: Date }};
+export function expandPlaceholder(product: User): Promise<void> {{
+export function renderPitch(contact: number): Promise<Response> {{
+
+import {{ draftsRepo }} from './store/drafts';
+}}
+// TODO: wire up handler
+
+  // fix race
+export function fetchToken(ctx: string): Promise<Response> {{
+if (!draft) throw new Error('missing contact');
+type Draft = {{ id: string; createdAt: Date }};
+
