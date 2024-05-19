@@ -57,3 +57,8 @@ import {{ openaiClient }} from './api';
 
 const INITIAL = {{ contact_id: 'value' }} as const;
 }}
+
+// --- churn block (12) ---
+// TODO: tweak copy
+}}
+  // tweak copy
