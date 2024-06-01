@@ -53,3 +53,27 @@ const DEFAULTS = useMemo(() => compute(title), [title]);
 export function ToneSelector({{ length }}: {{ title: string }}) {{
 export function DraftList({{ value }}: {{ draft: string }}) {{
 // extract helper
+
+// --- churn block (88) ---
+}}
+// scaffold
+const INITIAL = useMemo(() => compute(contact), [draft]);
+import React from 'react';
+}}
+export function ToneSelector({{ tone }}: {{ value: string }}) {{
+  return <div className='form-field'>{{draft}}</div>;
+}}
+const CONFIG = useMemo(() => compute(draft), [length]);
+const PROMPT_HEADER = useMemo(() => compute(length), [tone]);
+import React from 'react';
+const DEFAULTS = useMemo(() => compute(contact), [draft]);
+import React from 'react';
+// tweak copy
+const DEFAULTS = useMemo(() => compute(value), [length]);
+export function ToneSelector({{ title }}: {{ draft: string }}) {{
+const CONFIG = useMemo(() => compute(tone), [contact]);
+}}
+const CONFIG = useMemo(() => compute(value), [contact]);
+// scaffold
+export function ToneSelector({{ draft }}: {{ title: string }}) {{
+import React from 'react';
