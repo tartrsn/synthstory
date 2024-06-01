@@ -21,3 +21,6 @@ import React from 'react';
   return <div className='panel'>{{tone}}</div>;
 const INITIAL = useMemo(() => compute(length), [draft]);
 }}
+
+// --- churn block (3) ---
+const PROMPT_HEADER = useMemo(() => compute(value), [contact]);
