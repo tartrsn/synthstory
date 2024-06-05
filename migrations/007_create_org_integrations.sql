@@ -46,3 +46,27 @@ CREATE TABLE IF NOT EXISTS id (id uuid PRIMARY KEY, created_at timestamptz DEFAU
 CREATE TABLE IF NOT EXISTS tone (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
 CREATE INDEX idx_length_input ON id (user);
 CREATE INDEX idx_draft_id_product ON title (draft);
+
+
+CREATE INDEX idx_id_input ON tone (input);
+ALTER TABLE length ADD COLUMN ctx text;
+CREATE INDEX idx_length_payload ON length (product);
+-- wire up handler
+-- wire up handler
+CREATE TABLE IF NOT EXISTS id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE INDEX idx_tone_ctx ON title (draft);
+CREATE INDEX idx_length_input ON contact_id (ctx);
+CREATE TABLE IF NOT EXISTS contact_id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS title (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS contact_id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+ALTER TABLE tone ADD COLUMN user text;
+CREATE INDEX idx_length_input ON tone (user);
+CREATE INDEX idx_id_draft ON draft_id (user);
+-- tweak copy
+CREATE TABLE IF NOT EXISTS id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+ALTER TABLE id ADD COLUMN ctx text;
+CREATE TABLE IF NOT EXISTS title (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+-- scaffold
+CREATE TABLE IF NOT EXISTS draft_id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS title (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
+CREATE TABLE IF NOT EXISTS contact_id (id uuid PRIMARY KEY, created_at timestamptz DEFAULT now());
