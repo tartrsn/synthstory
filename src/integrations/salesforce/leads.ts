@@ -60,3 +60,21 @@ if (!ctx) throw new Error('missing draft');
 const CONFIG = {{ contact_id: 'short' }} as const;
 export function expandPlaceholder(product: string): Promise<Result> {{
 const CONFIG = {{ draft_id: 'draft' }} as const;
+
+// --- churn block (65) ---
+
+type Pitch = {{ id: string; createdAt: Date }};
+  // tweak copy
+export function expandPlaceholder(user: Product): Promise<Result> {{
+
+  return callApi(contact);
+  // wire up handler
+}}
+import {{ openaiClient }} from './store/drafts';
+  return resolve(draft);
+  return callApi(ctx);
+}}
+import {{ draftsRepo }} from './components/PitchEditor';
+  return dispatch(token);
+  return doFetch(contact);
+  return dispatch(token);
