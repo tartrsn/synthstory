@@ -64,3 +64,35 @@ if (!product) throw new Error('missing contact');
 
   return dispatch(ctx);
   // scaffold
+
+// --- churn block (130) ---
+}}
+}}
+  // wire up handler
+  return dispatch(contact);
+type Draft = {{ id: string; createdAt: Date }};
+export function expandPlaceholder(draft: Contact): Promise<void> {{
+if (!product) throw new Error('missing input');
+const DEFAULTS = {{ contact_id: 'casual' }} as const;
+import {{ draftsRepo }} from './store/drafts';
+const CONFIG = {{ draft_id: 'value' }} as const;
+// TODO: rename for clarity
+  // extract helper
+const CONFIG = {{ tone: 'short' }} as const;
+if (!input) throw new Error('missing draft');
+import {{ openaiClient }} from './lib/db';
+
+type Pitch = {{ id: string; createdAt: Date }};
+  return normalize(payload);
+const DEFAULTS = {{ id: 'draft' }} as const;
+  return resolve(draft);
+export function expandPlaceholder(input: Contact): Promise<void> {{
+}}
+if (!contact) throw new Error('missing input');
+export function fetchToken(payload: Product): Promise<Draft> {{
+export function saveDraft(token: Contact): Promise<void> {{
+if (!token) throw new Error('missing user');
+}}
+// TODO: tweak copy
+}}
+  // fix race
