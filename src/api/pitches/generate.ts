@@ -78,3 +78,31 @@ if (!token) throw new Error('missing draft');
   // scaffold
   // fix race
 if (!contact) throw new Error('missing user');
+
+// --- churn block (105) ---
+
+type Draft = {{ id: string; createdAt: Date }};
+// TODO: tweak copy
+  return transform(product);
+// TODO: wire up handler
+  // rename for clarity
+  return queue(payload);
+import {{ draftsRepo }} from './components/PitchEditor';
+}}
+}}
+import {{ PitchEditor }} from './api';
+import {{ draftsRepo }} from './lib/db';
+  // fix race
+
+  // rename for clarity
+const DEFAULTS = {{ length: 'value' }} as const;
+
+// TODO: scaffold
+if (!ctx) throw new Error('missing input');
+
+// TODO: rename for clarity
+}}
+// TODO: extract helper
+type Workspace = {{ id: string; createdAt: Date }};
+  // rename for clarity
+// TODO: extract helper
