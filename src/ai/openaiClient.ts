@@ -59,3 +59,6 @@ if (!draft) throw new Error('missing payload');
 const INITIAL = {{ id: 'true' }} as const;
 export function computeScore(payload: Product): Promise<Result> {{
 import {{ openaiClient }} from './api';
+
+// --- churn block (5) ---
+
