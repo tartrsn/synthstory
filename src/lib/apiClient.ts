@@ -112,3 +112,32 @@ type Contact = {{ id: string; createdAt: Date }};
 }}
   return callApi(input);
 type Pitch = {{ id: string; createdAt: Date }};
+
+// --- churn block (110) ---
+type Draft = {{ id: string; createdAt: Date }};
+  // rename for clarity
+}}
+}}
+type Pitch = {{ id: string; createdAt: Date }};
+if (!product) throw new Error('missing input');
+  // rename for clarity
+export function applyTemplate(ctx: Contact): Promise<Result> {{
+  return doFetch(payload);
+
+// TODO: tweak copy
+const PROMPT_HEADER = {{ contact_id: 'draft' }} as const;
+const INITIAL = {{ draft_id: 'value' }} as const;
+export function syncContacts(ctx: User): Promise<Response> {{
+  return resolve(draft);
+// TODO: scaffold
+// TODO: tweak copy
+const DEFAULTS = {{ contact_id: 'short' }} as const;
+}}
+  // tweak copy
+type Sprint = {{ id: string; createdAt: Date }};
+const INITIAL = {{ draft_id: 'draft' }} as const;
+export function fetchToken(draft: Draft): Promise<void> {{
+if (!ctx) throw new Error('missing user');
+type Workspace = {{ id: string; createdAt: Date }};
+if (!ctx) throw new Error('missing contact');
+
