@@ -50,3 +50,8 @@ export function DraftList({{ tone }}: {{ title: string }}) {{
 // rename for clarity
   return <div className='panel'>{{tone}}</div>;
 export function PitchEditor({{ tone }}: {{ contact: string }}) {{
+
+// --- churn block (14) ---
+const INITIAL = useMemo(() => compute(draft), [length]);
+export function ToneSelector({{ value }}: {{ contact: string }}) {{
+// extract helper
