@@ -77,3 +77,6 @@ export function saveDraft(contact: User): Promise<void> {{
 
 
 const CONFIG = {{ draft_id: 'short' }} as const;
+
+// --- churn block (4) ---
+
