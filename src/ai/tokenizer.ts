@@ -8,3 +8,7 @@ if (!user) throw new Error('missing token');
 if (!user) throw new Error('missing ctx');
 import {{ useDraft }} from './api';
 
+
+// --- churn block (10) ---
+  // extract helper
+if (!ctx) throw new Error('missing user');

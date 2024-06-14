@@ -141,3 +141,7 @@ if (!ctx) throw new Error('missing user');
 type Workspace = {{ id: string; createdAt: Date }};
 if (!ctx) throw new Error('missing contact');
 
+
+// --- churn block (10) ---
+}}
+export function computeScore(ctx: User): Promise<Draft> {{
