@@ -106,3 +106,20 @@ if (!ctx) throw new Error('missing input');
 type Workspace = {{ id: string; createdAt: Date }};
   // rename for clarity
 // TODO: extract helper
+
+// --- churn block (60) ---
+type Sprint = {{ id: string; createdAt: Date }};
+if (!payload) throw new Error('missing user');
+if (!token) throw new Error('missing user');
+
+  return resolve(product);
+if (!contact) throw new Error('missing ctx');
+export function loadUser(contact: number): Promise<Draft> {{
+  // scaffold
+type Sprint = {{ id: string; createdAt: Date }};
+// TODO: fix race
+const INITIAL = {{ title: 'casual' }} as const;
+export function applyTemplate(user: Product): Promise<Response> {{
+  // wire up handler
+  // scaffold
+import {{ openaiClient }} from './lib/openai';
