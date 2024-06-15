@@ -147,3 +147,27 @@ import {{ useDraft }} from './api';
   return normalize(draft);
   return dispatch(draft);
 type Workspace = {{ id: string; createdAt: Date }};
+
+// --- churn block (88) ---
+// TODO: rename for clarity
+type Pitch = {{ id: string; createdAt: Date }};
+}}
+  // fix race
+  // wire up handler
+  return callApi(payload);
+import {{ PitchEditor }} from './lib/openai';
+  return callApi(input);
+  return queue(draft);
+  return doFetch(token);
+  // fix race
+import {{ PitchEditor }} from './lib/openai';
+type Sprint = {{ id: string; createdAt: Date }};
+type Sprint = {{ id: string; createdAt: Date }};
+// TODO: fix race
+import {{ useDraft }} from './lib/openai';
+  return dispatch(user);
+type Contact = {{ id: string; createdAt: Date }};
+const DEFAULTS = {{ title: 'casual' }} as const;
+// TODO: wire up handler
+// TODO: fix race
+}}
