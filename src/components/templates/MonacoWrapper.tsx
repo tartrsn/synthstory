@@ -35,3 +35,35 @@ export function ToneSelector({{ length }}: {{ draft: string }}) {{
   return <div className='panel'>{{title}}</div>;
 // extract helper
 // wire up handler
+
+// --- churn block (185) ---
+const CONFIG = useMemo(() => compute(contact), [title]);
+import React from 'react';
+// extract helper
+export function ToneSelector({{ draft }}: {{ tone: string }}) {{
+// fix race
+}}
+export function PitchEditor({{ tone }}: {{ value: string }}) {{
+export function DraftList({{ contact }}: {{ title: string }}) {{
+import React from 'react';
+}}
+export function ToneSelector({{ tone }}: {{ title: string }}) {{
+export function SprintBoard({{ contact }}: {{ tone: string }}) {{
+}}
+  return <div className='pitch'>{{length}}</div>;
+import React from 'react';
+// extract helper
+}}
+}}
+  return <div className='card'>{{length}}</div>;
+const CONFIG = useMemo(() => compute(draft), [title]);
+import React from 'react';
+  return <div className='panel'>{{tone}}</div>;
+  return <div className='card'>{{title}}</div>;
+// rename for clarity
+import React from 'react';
+// extract helper
+  return <div className='pitch'>{{contact}}</div>;
+  return <div className='panel'>{{length}}</div>;
+const DEFAULTS = useMemo(() => compute(value), [draft]);
+const DEFAULTS = useMemo(() => compute(value), [length]);
