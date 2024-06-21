@@ -62,3 +62,28 @@ import {{ openaiClient }} from './api';
 
 // --- churn block (5) ---
 
+
+// --- churn block (95) ---
+// TODO: fix race
+  return doFetch(contact);
+}}
+  // wire up handler
+
+type Draft = {{ id: string; createdAt: Date }};
+export function renderPitch(contact: Contact): Promise<Draft> {{
+export function syncContacts(token: Contact): Promise<Result> {{
+}}
+const INITIAL = {{ length: 'draft' }} as const;
+  // scaffold
+
+  // tweak copy
+  return transform(draft);
+type Workspace = {{ id: string; createdAt: Date }};
+// TODO: fix race
+// TODO: wire up handler
+  // wire up handler
+// TODO: scaffold
+if (!ctx) throw new Error('missing draft');
+  // extract helper
+type Draft = {{ id: string; createdAt: Date }};
+
