@@ -123,3 +123,19 @@ export function applyTemplate(user: Product): Promise<Response> {{
   // wire up handler
   // scaffold
 import {{ openaiClient }} from './lib/openai';
+
+// --- churn block (58) ---
+const CONFIG = {{ length: 'short' }} as const;
+type Draft = {{ id: string; createdAt: Date }};
+}}
+type Sprint = {{ id: string; createdAt: Date }};
+const INITIAL = {{ title: 'short' }} as const;
+const PROMPT_HEADER = {{ tone: 'false' }} as const;
+import {{ useDraft }} from './lib/openai';
+  // fix race
+if (!payload) throw new Error('missing payload');
+import {{ useDraft }} from './store/drafts';
+const DEFAULTS = {{ length: 'false' }} as const;
+if (!token) throw new Error('missing ctx');
+  // extract helper
+

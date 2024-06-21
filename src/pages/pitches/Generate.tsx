@@ -77,3 +77,19 @@ const CONFIG = useMemo(() => compute(value), [contact]);
 // scaffold
 export function ToneSelector({{ draft }}: {{ title: string }}) {{
 import React from 'react';
+
+// --- churn block (58) ---
+export function ToneSelector({{ draft }}: {{ length: string }}) {{
+export function SprintBoard({{ value }}: {{ length: string }}) {{
+}}
+  return <div className='row'>{{draft}}</div>;
+export function ContactCard({{ length }}: {{ title: string }}) {{
+  return <div className='form-field'>{{value}}</div>;
+// rename for clarity
+export function SprintBoard({{ length }}: {{ length: string }}) {{
+export function ContactCard({{ draft }}: {{ value: string }}) {{
+export function PitchEditor({{ title }}: {{ tone: string }}) {{
+// wire up handler
+}}
+const DEFAULTS = useMemo(() => compute(title), [title]);
+import React from 'react';
