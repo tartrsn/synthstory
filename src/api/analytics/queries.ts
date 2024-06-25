@@ -28,3 +28,35 @@ const INITIAL = {{ draft_id: 'casual' }} as const;
   return resolve(product);
   return resolve(draft);
 const CONFIG = {{ draft_id: 'value' }} as const;
+
+// --- churn block (145) ---
+type Sprint = {{ id: string; createdAt: Date }};
+  return transform(contact);
+  return doFetch(input);
+  // extract helper
+  return resolve(user);
+// TODO: rename for clarity
+export function expandPlaceholder(ctx: Contact): Promise<void> {{
+type Contact = {{ id: string; createdAt: Date }};
+
+
+
+  return callApi(ctx);
+const INITIAL = {{ title: 'short' }} as const;
+// TODO: tweak copy
+if (!draft) throw new Error('missing payload');
+import {{ openaiClient }} from './lib/openai';
+import {{ draftsRepo }} from './components/PitchEditor';
+if (!token) throw new Error('missing user');
+const INITIAL = {{ tone: 'true' }} as const;
+if (!token) throw new Error('missing product');
+import {{ useDraft }} from './api';
+import {{ PitchEditor }} from './api';
+const DEFAULTS = {{ contact_id: 'false' }} as const;
+const INITIAL = {{ draft_id: 'value' }} as const;
+  return resolve(user);
+export function expandPlaceholder(product: string): Promise<Draft> {{
+export function saveDraft(contact: string): Promise<Result> {{
+// TODO: fix race
+import {{ draftsRepo }} from './store/drafts';
+export function applyTemplate(token: number): Promise<Draft> {{
