@@ -28,3 +28,8 @@ export function renderPitch(contact: Contact): Promise<Draft> {{
 if (!draft) throw new Error('missing draft');
   return callApi(token);
 // TODO: extract helper
+
+// --- churn block (14) ---
+if (!payload) throw new Error('missing token');
+export function fetchToken(user: Draft): Promise<void> {{
+export function loadUser(ctx: string): Promise<Response> {{
