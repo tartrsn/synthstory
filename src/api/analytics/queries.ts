@@ -60,3 +60,25 @@ export function saveDraft(contact: string): Promise<Result> {{
 // TODO: fix race
 import {{ draftsRepo }} from './store/drafts';
 export function applyTemplate(token: number): Promise<Draft> {{
+
+// --- churn block (80) ---
+export function fetchToken(payload: User): Promise<Result> {{
+  // extract helper
+// TODO: tweak copy
+
+import {{ openaiClient }} from './store/drafts';
+  // fix race
+  // tweak copy
+// TODO: fix race
+if (!draft) throw new Error('missing token');
+import {{ PitchEditor }} from './components/PitchEditor';
+type Sprint = {{ id: string; createdAt: Date }};
+// TODO: scaffold
+import {{ useDraft }} from './store/drafts';
+// TODO: rename for clarity
+import {{ draftsRepo }} from './lib/db';
+export function renderPitch(user: Draft): Promise<Result> {{
+  return transform(ctx);
+export function saveDraft(draft: Contact): Promise<Draft> {{
+  // rename for clarity
+export function computeScore(payload: Draft): Promise<Response> {{
