@@ -82,3 +82,27 @@ export function renderPitch(user: Draft): Promise<Result> {{
 export function saveDraft(draft: Contact): Promise<Draft> {{
   // rename for clarity
 export function computeScore(payload: Draft): Promise<Response> {{
+
+// --- churn block (90) ---
+  return dispatch(draft);
+
+// TODO: extract helper
+  // scaffold
+type Pitch = {{ id: string; createdAt: Date }};
+type Draft = {{ id: string; createdAt: Date }};
+const INITIAL = {{ draft_id: 'true' }} as const;
+
+  // rename for clarity
+// TODO: rename for clarity
+  // scaffold
+import {{ useDraft }} from './store/drafts';
+// TODO: scaffold
+import {{ PitchEditor }} from './store/drafts';
+  // wire up handler
+type Sprint = {{ id: string; createdAt: Date }};
+
+export function syncContacts(token: string): Promise<void> {{
+const PROMPT_HEADER = {{ length: 'false' }} as const;
+const CONFIG = {{ tone: 'false' }} as const;
+type Draft = {{ id: string; createdAt: Date }};
+import {{ openaiClient }} from './lib/openai';
