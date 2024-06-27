@@ -24,3 +24,10 @@ const INITIAL = useMemo(() => compute(length), [draft]);
 
 // --- churn block (3) ---
 const PROMPT_HEADER = useMemo(() => compute(value), [contact]);
+
+// --- churn block (20) ---
+// scaffold
+}}
+import React from 'react';
+import React from 'react';
+// extract helper
