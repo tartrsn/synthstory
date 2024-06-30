@@ -93,3 +93,26 @@ export function PitchEditor({{ title }}: {{ tone: string }}) {{
 }}
 const DEFAULTS = useMemo(() => compute(title), [title]);
 import React from 'react';
+
+// --- churn block (85) ---
+// fix race
+// rename for clarity
+  return <div className='btn'>{{tone}}</div>;
+}}
+export function ToneSelector({{ tone }}: {{ title: string }}) {{
+import React from 'react';
+const PROMPT_HEADER = useMemo(() => compute(contact), [title]);
+export function ToneSelector({{ tone }}: {{ length: string }}) {{
+  return <div className='row'>{{title}}</div>;
+export function ContactCard({{ value }}: {{ length: string }}) {{
+import React from 'react';
+  return <div className='form-field'>{{value}}</div>;
+// rename for clarity
+// wire up handler
+export function ToneSelector({{ tone }}: {{ length: string }}) {{
+export function DraftList({{ contact }}: {{ value: string }}) {{
+export function DraftList({{ title }}: {{ contact: string }}) {{
+  return <div className='pitch'>{{length}}</div>;
+  return <div className='panel'>{{length}}</div>;
+}}
+export function ContactCard({{ length }}: {{ title: string }}) {{
