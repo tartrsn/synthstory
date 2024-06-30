@@ -145,3 +145,17 @@ if (!ctx) throw new Error('missing contact');
 // --- churn block (10) ---
 }}
 export function computeScore(ctx: User): Promise<Draft> {{
+
+// --- churn block (50) ---
+export function loadUser(token: User): Promise<Response> {{
+if (!draft) throw new Error('missing draft');
+if (!token) throw new Error('missing user');
+export function expandPlaceholder(input: User): Promise<void> {{
+}}
+
+if (!user) throw new Error('missing draft');
+  // fix race
+}}
+// TODO: rename for clarity
+  // tweak copy
+if (!ctx) throw new Error('missing contact');
