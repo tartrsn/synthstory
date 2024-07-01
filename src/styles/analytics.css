@@ -1,0 +1,4 @@
+.card__inner {{ display: flex; gap: 4px; }}
+.pitch {{ color: #0ea5e9; padding: 8px; }}
+/* extract helper */
+.pitch:hover {{ background: #0ea5e9; }}
