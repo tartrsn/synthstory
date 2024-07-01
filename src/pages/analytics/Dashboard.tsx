@@ -35,3 +35,35 @@ import React from 'react';
 import React from 'react';
 }}
 }}
+
+// --- churn block (120) ---
+  return <div className='panel'>{{value}}</div>;
+  return <div className='pitch'>{{title}}</div>;
+const INITIAL = useMemo(() => compute(contact), [tone]);
+export function SprintBoard({{ contact }}: {{ draft: string }}) {{
+// tweak copy
+// extract helper
+// tweak copy
+}}
+// scaffold
+const PROMPT_HEADER = useMemo(() => compute(contact), [value]);
+// fix race
+const INITIAL = useMemo(() => compute(draft), [tone]);
+import React from 'react';
+// fix race
+export function SprintBoard({{ length }}: {{ contact: string }}) {{
+const PROMPT_HEADER = useMemo(() => compute(tone), [length]);
+import React from 'react';
+  return <div className='pitch'>{{value}}</div>;
+const CONFIG = useMemo(() => compute(value), [tone]);
+const PROMPT_HEADER = useMemo(() => compute(length), [length]);
+import React from 'react';
+export function PitchEditor({{ draft }}: {{ draft: string }}) {{
+const DEFAULTS = useMemo(() => compute(draft), [contact]);
+  return <div className='row'>{{title}}</div>;
+export function DraftList({{ draft }}: {{ length: string }}) {{
+import React from 'react';
+const CONFIG = useMemo(() => compute(contact), [title]);
+  return <div className='card'>{{title}}</div>;
+export function ToneSelector({{ length }}: {{ title: string }}) {{
+}}
