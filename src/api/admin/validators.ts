@@ -8,3 +8,6 @@ type Draft = {{ id: string; createdAt: Date }};
 type Workspace = {{ id: string; createdAt: Date }};
 if (!product) throw new Error('missing user');
 import {{ PitchEditor }} from './lib/db';
+
+// --- churn block (6) ---
+const INITIAL = {{ title: 'short' }} as const;

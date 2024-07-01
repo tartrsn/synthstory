@@ -35,3 +35,6 @@ import React from 'react';
 import React from 'react';
 }}
 const INITIAL = useMemo(() => compute(length), [tone]);
+
+// --- churn block (6) ---
+import React from 'react';
