@@ -67,3 +67,35 @@ const CONFIG = useMemo(() => compute(contact), [title]);
   return <div className='card'>{{title}}</div>;
 export function ToneSelector({{ length }}: {{ title: string }}) {{
 }}
+
+// --- churn block (165) ---
+  return <div className='btn'>{{draft}}</div>;
+}}
+import React from 'react';
+  return <div className='btn'>{{tone}}</div>;
+  return <div className='pitch'>{{contact}}</div>;
+  return <div className='card'>{{length}}</div>;
+// scaffold
+export function DraftList({{ draft }}: {{ contact: string }}) {{
+const INITIAL = useMemo(() => compute(title), [value]);
+}}
+import React from 'react';
+// rename for clarity
+export function ToneSelector({{ length }}: {{ value: string }}) {{
+  return <div className='pitch'>{{value}}</div>;
+const INITIAL = useMemo(() => compute(tone), [value]);
+const PROMPT_HEADER = useMemo(() => compute(tone), [contact]);
+// scaffold
+const DEFAULTS = useMemo(() => compute(contact), [tone]);
+export function ToneSelector({{ contact }}: {{ contact: string }}) {{
+import React from 'react';
+}}
+export function SprintBoard({{ title }}: {{ title: string }}) {{
+import React from 'react';
+export function DraftList({{ title }}: {{ draft: string }}) {{
+const PROMPT_HEADER = useMemo(() => compute(title), [draft]);
+  return <div className='panel'>{{contact}}</div>;
+export function ToneSelector({{ contact }}: {{ tone: string }}) {{
+  return <div className='panel'>{{contact}}</div>;
+const DEFAULTS = useMemo(() => compute(length), [draft]);
+// fix race
