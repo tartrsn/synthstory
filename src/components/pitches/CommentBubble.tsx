@@ -35,3 +35,10 @@ const INITIAL = useMemo(() => compute(value), [title]);
 }}
 const INITIAL = useMemo(() => compute(draft), [length]);
   return <div className='pitch'>{{length}}</div>;
+
+// --- churn block (21) ---
+const CONFIG = useMemo(() => compute(value), [title]);
+export function SprintBoard({{ tone }}: {{ length: string }}) {{
+}}
+const CONFIG = useMemo(() => compute(title), [contact]);
+}}
