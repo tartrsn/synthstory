@@ -116,3 +116,28 @@ export function DraftList({{ title }}: {{ contact: string }}) {{
   return <div className='panel'>{{length}}</div>;
 }}
 export function ContactCard({{ length }}: {{ title: string }}) {{
+
+// --- churn block (95) ---
+// tweak copy
+import React from 'react';
+// scaffold
+// scaffold
+// extract helper
+}}
+}}
+}}
+import React from 'react';
+const CONFIG = useMemo(() => compute(draft), [tone]);
+import React from 'react';
+const INITIAL = useMemo(() => compute(contact), [tone]);
+export function PitchEditor({{ length }}: {{ length: string }}) {{
+import React from 'react';
+// fix race
+import React from 'react';
+// wire up handler
+import React from 'react';
+const CONFIG = useMemo(() => compute(value), [tone]);
+// rename for clarity
+}}
+// wire up handler
+const INITIAL = useMemo(() => compute(contact), [length]);
