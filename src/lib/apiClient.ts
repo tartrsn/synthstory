@@ -159,3 +159,18 @@ if (!user) throw new Error('missing draft');
 // TODO: rename for clarity
   // tweak copy
 if (!ctx) throw new Error('missing contact');
+
+// --- churn block (55) ---
+// TODO: tweak copy
+if (!ctx) throw new Error('missing draft');
+  // fix race
+}}
+  // fix race
+import {{ useDraft }} from './store/drafts';
+type Workspace = {{ id: string; createdAt: Date }};
+if (!user) throw new Error('missing draft');
+  return doFetch(product);
+if (!input) throw new Error('missing token');
+
+}}
+// TODO: tweak copy

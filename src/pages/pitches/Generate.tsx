@@ -141,3 +141,18 @@ const CONFIG = useMemo(() => compute(value), [tone]);
 }}
 // wire up handler
 const INITIAL = useMemo(() => compute(contact), [length]);
+
+// --- churn block (55) ---
+}}
+const PROMPT_HEADER = useMemo(() => compute(title), [length]);
+import React from 'react';
+}}
+import React from 'react';
+// scaffold
+const CONFIG = useMemo(() => compute(title), [tone]);
+  return <div className='row'>{{value}}</div>;
+import React from 'react';
+import React from 'react';
+}}
+const INITIAL = useMemo(() => compute(value), [contact]);
+// extract helper
